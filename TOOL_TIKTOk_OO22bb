@@ -1,0 +1,101 @@
+from cfonts import render
+import time, os, requests, json, webbrowser
+
+C = '\033[1;34m'; E = '\033[1;33m'; R = "\033[1;31m"; G = '\033[1;97m'; W = '\x1b[0m'
+a3 = '\x1b[1;32m'; a4 = '\x1b[1;33m'; P2 = '\x1b[38;5;190m'
+J21 = '\x1b[38;5;204m'; J22 = '\x1b[38;5;209m'; RED = '\x1b[1;31m'
+
+def banner():
+    print(f"{C}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
+    print(f"{C}┃{E}   {R}TikTok Tool{C}     ┃{R}Dev: {G}@oo22bb {C}┃{R}CH: {G}@SOFESKR{G}")
+    print(f"{C}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
+    output = render('Server', font='block', colors=['white', 'red'], align='center', space=True)
+    print('\033[1m' + output)
+    print(f"{C}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
+
+if __name__ == "__main__":
+    banner()
+    print(f"""
+    	{W}[{a3}1{W}] {J21}= {a4}Check  {J22} - {RED} فحص
+    	{W}[{a3}2{W}] {J21}= {a4}Pull List  {J22} - {RED} سحب
+    	{W}[{a3}3{W}] {J21}= {a4}Services {J22} - {RED} خدمات 
+    """)
+    tool = int(input(f'\t{W}[{RED}×{W}] {P2}Enter Number : '))
+    os.system('clear')
+    banner()
+
+    if tool == 1:
+        print(f"""
+\t{W}[{a3}1{W}] {J21}= {a4}Check List Gmail {J22} - {RED}فحص لسته جيميل
+\t{W}[{a3}2{W}] {J21}= {a4}Check List Hotmail {J22} - {RED}فحص لسته هوتميل
+\t{W}[{a3}3{W}] {J21}= {a4}Random Gmail {J22} - {RED}عشوائي جيميل
+\t{W}[{a3}4{W}] {J21}= {a4}Random Hotmail {J22} - {RED}عشوائي هوتميل
+""")
+        choice = int(input(f'\t{W}[{RED}×{W}] {P2}Enter Number : '))
+        os.system('clear')
+        if choice == 1:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/ToolTikTok/main/ToolTikTok.py").text)
+        elif choice == 2:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/ToolTikTokRandomGamil/main/Tool%20Tiktok%20random%20gamil").text)
+        elif choice == 3:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/TikTok-random-Gm-/main/TikTok%5Bgm%5Brandom%5D%5D").text)
+        elif choice == 4:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/Tik-ran-hot-/main/Tik%5Bran%5D%5Bhot%5D").text)
+        else:
+            print(f'{RED}Choice ERROR - اختيار خطأ')
+
+    elif tool == 2:
+        print(f"""
+\t{W}[{a3}1{W}] {J21}= {a4}Country Arabs {J22} - {RED}سحب لسته من دول عربيه
+\t{W}[{a3}2{W}] {J21}= {a4}Get List from Following {J22} - {RED}سحب لسته من يتابع
+\t{W}[{a3}3{W}] {J21}= {a4}Get List Random High {J22} - {RED}سحب لسته عالي فقط
+\t{W}[{a3}4{W}] {J21}= {a4}Get List from ar and data {J22} - {RED}سحب لسته عرب مع انشاء
+\t{W}[{a3}5{W}] {J21}= {a4}Get List from Folowers {J22} - {RED}سحب لسته من متابعين
+        """)
+        cho = int(input(f'\t{W}[{RED}×{W}] {P2}Enter Number : '))
+        os.system('clear')
+        if cho == 1:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/GetList-ar-/main/GetList%5Bar%5D").text)
+        elif cho == 2:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/getlist_following-/main/get").text)
+        elif cho == 3:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/get_list_exstre/main/tik_list_high").text)
+        elif cho == 4:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/get_list_ar_data/main/ar_da").text)
+        elif cho == 5:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/TikTok_Follows_list/main/Followers").text)
+        else:
+            print(f'{RED}Choice ERROR - اختيار خطأ')
+
+    elif tool == 3:
+        print(f"""
+\t{W}[{a3}1{W}] {J21}= {a4}Info from UserName {J22} - {RED}معلومات من يوزر
+\t{W}[{a3}2{W}] {J21}= {a4}Email To User {J22} - {RED}استخراج اليوزر من الايميل
+\t{W}[{a3}3{W}] {J21}= {a4}Reset Code  {J22} - {RED}ارسال كود الى ايميل
+\t{W}[{a3}4{W}] {J21}= {a4}Extract Sesoin {J22} - {RED}استخراج سيشن
+\t{W}[{a3}5{W}] {J21}= {a4}Check Level from UserName {J22} - {RED}فحص لفل من يوزر
+\t{W}[{a3}6{W}] {J21}= {a4}Reports {J22} - {RED}بلاغات
+""")
+        save = int(input(f'\t{W}[{RED}×{W}] {P2}Enter Number : '))
+        os.system('clear')
+        if save == 1:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/info/main/info").text)
+        elif save == 2:
+            API_URL = "https://tik-email-levi.replit.app/get-username"
+            email = input("Eamil : ")
+            proxy = input('Proxy : ')
+            data = {"email": email, "proxy": proxy}
+            response = requests.post(API_URL, json=data, timeout=120)
+            result = response.json()
+            print(result)
+        elif save == 3:
+            exec(requests.get('https://raw.githubusercontent.com/QDDQQ1/rest/main/rest').text)
+        elif save == 4:
+            webbrowser.open("https://vt.tiktok.com/ZSkUaFXQf/")
+            print(f'	{a3}Done Open')
+        elif save == 5:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/level/main/level").text)
+        elif save == 6:
+            exec(requests.get("https://raw.githubusercontent.com/QDDQQ1/rep/main/rep").text)
+        else:
+            print(f'{RED}Choice Eror')
